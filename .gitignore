@@ -1,0 +1,30 @@
+
+# Dataset files — do not upload to GitHub
+data/
+data/color/
+data/grayscale/
+data/segmented/
+data/leaf_grouping/
+data/external/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+
+# Model checkpoints and outputs
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Temporary files
+.DS_Store
+Thumbs.db
