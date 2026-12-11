@@ -1,0 +1,13 @@
+{
+  "run_id": "resnet18_segmented_80_20_seed42",
+  "condition": "external_segmented",
+  "num_images": 1828,
+  "num_classes_evaluated": 21,
+  "accuracy_21_masked": 0.22428884026258206,
+  "accuracy_38_unmasked": 0.21170678336980306,
+  "macro_precision_21": 0.31005701148461146,
+  "macro_recall_21": 0.2288093860438678,
+  "macro_f1_21": 0.17383256613404616,
+  "weighted_f1_21": 0.1944076368527022,
+  "inference_seconds": 5.044041600005585
+}

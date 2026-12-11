@@ -1,0 +1,13 @@
+{
+  "run_id": "alexnet_color_80_20_seed42",
+  "condition": "external_rgb_raw",
+  "num_images": 2571,
+  "num_classes_evaluated": 28,
+  "accuracy_28_masked": 0.15130299494360172,
+  "accuracy_38_unmasked": 0.12563204978607545,
+  "macro_precision_28": 0.17435652975793983,
+  "macro_recall_28": 0.14205068279351774,
+  "macro_f1_28": 0.10555695279078439,
+  "weighted_f1_28": 0.12148937652267779,
+  "inference_seconds": 110.4736133999977
+}

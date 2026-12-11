@@ -1,0 +1,13 @@
+{
+  "run_id": "alexnet_color_20_80_seed42",
+  "model": "alexnet",
+  "representation": "color",
+  "split": "20_80",
+  "best_epoch": 8,
+  "best_val_macro_f1": 0.9616956904657965,
+  "epochs_completed": 10,
+  "total_training_seconds": 455.11951930000214,
+  "batch_size": 64,
+  "workers": 2,
+  "split_file": "D:\\CS663-Plant-Disease-Detection\\data\\splits\\split_20_80_final.csv"
+}

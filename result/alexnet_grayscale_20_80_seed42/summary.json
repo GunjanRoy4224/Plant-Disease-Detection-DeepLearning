@@ -1,0 +1,13 @@
+{
+  "run_id": "alexnet_grayscale_20_80_seed42",
+  "model": "alexnet",
+  "representation": "grayscale",
+  "split": "20_80",
+  "best_epoch": 10,
+  "best_val_macro_f1": 0.9071638983120135,
+  "epochs_completed": 10,
+  "total_training_seconds": 360.0328745999723,
+  "batch_size": 64,
+  "workers": 2,
+  "split_file": "D:\\CS663-Plant-Disease-Detection\\data\\splits\\split_20_80_final.csv"
+}

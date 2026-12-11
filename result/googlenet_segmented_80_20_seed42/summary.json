@@ -1,0 +1,13 @@
+{
+  "run_id": "googlenet_segmented_80_20_seed42",
+  "model": "googlenet",
+  "representation": "segmented",
+  "split": "80_20",
+  "best_epoch": 9,
+  "best_val_macro_f1": 0.9916724776682564,
+  "epochs_completed": 10,
+  "total_training_seconds": 12030.406062100024,
+  "batch_size": 64,
+  "workers": 2,
+  "split_file": "D:\\CS663-Plant-Disease-Detection\\data\\splits\\split_80_20_final.csv"
+}

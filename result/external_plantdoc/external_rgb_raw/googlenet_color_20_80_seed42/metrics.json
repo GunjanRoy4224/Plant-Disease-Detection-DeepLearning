@@ -1,0 +1,13 @@
+{
+  "run_id": "googlenet_color_20_80_seed42",
+  "condition": "external_rgb_raw",
+  "num_images": 2571,
+  "num_classes_evaluated": 28,
+  "accuracy_28_masked": 0.20108907040062232,
+  "accuracy_38_unmasked": 0.15830416180474524,
+  "macro_precision_28": 0.27425696972465974,
+  "macro_recall_28": 0.18027252340342545,
+  "macro_f1_28": 0.152195097731116,
+  "weighted_f1_28": 0.17572315774041602,
+  "inference_seconds": 106.40611180000269
+}

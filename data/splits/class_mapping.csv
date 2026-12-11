@@ -1,0 +1,39 @@
+class_idx,class_name,crop,condition,is_healthy,plantvillage_images,plantvillage_groups,plantvillage_source_verified,plantdoc_class,plantdoc_valid_images,plantseg_prefix,plantseg_images
+0,Apple___Apple_scab,Apple,Apple_scab,False,630,108,630,Apple Scab Leaf,92,apple_scab,168
+1,Apple___Black_rot,Apple,Black_rot,False,621,71,621,,0,apple_black_rot,63
+2,Apple___Cedar_apple_rust,Apple,Cedar_apple_rust,False,275,69,275,Apple rust leaf,88,apple_rust,98
+3,Apple___healthy,Apple,healthy,True,1645,257,1645,Apple leaf,91,,0
+4,Blueberry___healthy,Blueberry,healthy,True,1502,160,1502,Blueberry leaf,117,,0
+5,Cherry_(including_sour)___Powdery_mildew,Cherry_(including_sour),Powdery_mildew,False,1052,65,1052,,0,cherry_powdery_mildew,25
+6,Cherry_(including_sour)___healthy,Cherry_(including_sour),healthy,True,854,109,850,Cherry leaf,57,,0
+7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize),Cercospora_leaf_spot Gray_leaf_spot,False,513,237,0,Corn Gray leaf spot,68,corn_gray_leaf_spot,76
+8,Corn_(maize)___Common_rust_,Corn_(maize),Common_rust_,False,1192,355,0,Corn rust leaf,116,corn_rust,120
+9,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize),Northern_Leaf_Blight,False,985,574,0,Corn leaf blight,192,corn_northern_leaf_blight,92
+10,Corn_(maize)___healthy,Corn_(maize),healthy,True,1162,404,0,,0,,0
+11,Grape___Black_rot,Grape,Black_rot,False,1180,295,1180,grape leaf black rot,64,grape_black_rot,88
+12,Grape___Esca_(Black_Measles),Grape,Esca_(Black_Measles),False,1383,346,1383,,0,,0
+13,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape,Leaf_blight_(Isariopsis_Leaf_Spot),False,1076,269,1076,,0,grape_leaf_spot,69
+14,Grape___healthy,Grape,healthy,True,423,106,0,grape leaf,69,,0
+15,Orange___Haunglongbing_(Citrus_greening),Orange,Haunglongbing_(Citrus_greening),False,5507,991,5507,,0,,0
+16,Peach___Bacterial_spot,Peach,Bacterial_spot,False,2297,332,2297,,0,,0
+17,Peach___healthy,Peach,healthy,True,360,57,360,Peach leaf,112,,0
+18,"Pepper,_bell___Bacterial_spot","Pepper,_bell",Bacterial_spot,False,997,175,997,Bell_pepper leaf spot,71,bell_pepper_bacterial_spot,53
+19,"Pepper,_bell___healthy","Pepper,_bell",healthy,True,1478,167,1476,Bell_pepper leaf,61,,0
+20,Potato___Early_blight,Potato,Early_blight,False,1000,250,1000,Potato leaf early blight,116,potato_early_blight,68
+21,Potato___Late_blight,Potato,Late_blight,False,1000,250,1000,Potato leaf late blight,105,potato_late_blight,78
+22,Potato___healthy,Potato,healthy,True,152,38,152,,0,,0
+23,Raspberry___healthy,Raspberry,healthy,True,371,37,371,Raspberry leaf,119,,0
+24,Soybean___healthy,Soybean,healthy,True,5090,509,5090,Soyabean leaf,65,,0
+25,Squash___Powdery_mildew,Squash,Powdery_mildew,False,1835,777,0,Squash Powdery mildew leaf,130,squash_powdery_mildew,144
+26,Strawberry___Leaf_scorch,Strawberry,Leaf_scorch,False,1109,216,776,,0,strawberry_leaf_scorch,19
+27,Strawberry___healthy,Strawberry,healthy,True,456,115,456,Strawberry leaf,96,,0
+28,Tomato___Bacterial_spot,Tomato,Bacterial_spot,False,2127,532,2127,Tomato leaf bacterial spot,109,tomato_bacterial_leaf_spot,90
+29,Tomato___Early_blight,Tomato,Early_blight,False,1000,251,999,Tomato Early blight leaf,88,tomato_early_blight,153
+30,Tomato___Late_blight,Tomato,Late_blight,False,1909,638,920,Tomato leaf late blight,111,tomato_late_blight,117
+31,Tomato___Leaf_Mold,Tomato,Leaf_Mold,False,952,238,952,Tomato mold leaf,90,tomato_leaf_mold,102
+32,Tomato___Septoria_leaf_spot,Tomato,Septoria_leaf_spot,False,1771,532,1000,Tomato Septoria leaf spot,150,tomato_septoria_leaf_spot,99
+33,Tomato___Spider_mites Two-spotted_spider_mite,Tomato,Spider_mites Two-spotted_spider_mite,False,1676,419,1676,Tomato two spotted spider mites leaf,2,,0
+34,Tomato___Target_Spot,Tomato,Target_Spot,False,1404,351,1404,,0,,0
+35,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato,Tomato_Yellow_Leaf_Curl_Virus,False,5357,1671,2738,Tomato leaf yellow virus,76,tomato_yellow_leaf_curl_virus,63
+36,Tomato___Tomato_mosaic_virus,Tomato,Tomato_mosaic_virus,False,373,219,0,Tomato leaf mosaic virus,53,tomato_mosaic_virus,43
+37,Tomato___healthy,Tomato,healthy,True,1591,451,999,Tomato leaf,63,,0

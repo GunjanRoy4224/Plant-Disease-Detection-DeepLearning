@@ -1,0 +1,13 @@
+{
+  "run_id": "alexnet_segmented_20_80_seed42",
+  "condition": "external_segmented",
+  "num_images": 2571,
+  "num_classes_evaluated": 28,
+  "accuracy_28_masked": 0.16258265266433294,
+  "accuracy_38_unmasked": 0.1454686892259821,
+  "macro_precision_28": 0.21896840313273627,
+  "macro_recall_28": 0.1330257736092605,
+  "macro_f1_28": 0.09647765754248828,
+  "weighted_f1_28": 0.11360961665086414,
+  "inference_seconds": 42.277014999999665
+}

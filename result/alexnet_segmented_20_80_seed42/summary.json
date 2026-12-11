@@ -1,0 +1,13 @@
+{
+  "run_id": "alexnet_segmented_20_80_seed42",
+  "model": "alexnet",
+  "representation": "segmented",
+  "split": "20_80",
+  "best_epoch": 8,
+  "best_val_macro_f1": 0.9608312723638006,
+  "epochs_completed": 10,
+  "total_training_seconds": 302.283520099998,
+  "batch_size": 64,
+  "workers": 2,
+  "split_file": "D:\\CS663-Plant-Disease-Detection\\data\\splits\\split_20_80_final.csv"
+}

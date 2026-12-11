@@ -1,0 +1,13 @@
+{
+  "run_id": "googlenet_segmented_50_50_seed42",
+  "condition": "external_segmented",
+  "num_images": 1828,
+  "num_classes_evaluated": 21,
+  "accuracy_21_masked": 0.1963894967177243,
+  "accuracy_38_unmasked": 0.18927789934354486,
+  "macro_precision_21": 0.315199350605648,
+  "macro_recall_21": 0.20385768778092636,
+  "macro_f1_21": 0.1640894924263433,
+  "weighted_f1_21": 0.18506600765887288,
+  "inference_seconds": 5.190355799997633
+}

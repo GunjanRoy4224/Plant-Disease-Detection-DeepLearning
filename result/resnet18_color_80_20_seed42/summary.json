@@ -1,0 +1,13 @@
+{
+  "run_id": "resnet18_color_80_20_seed42",
+  "model": "resnet18",
+  "representation": "color",
+  "split": "80_20",
+  "best_epoch": 9,
+  "best_val_macro_f1": 0.9921639357572954,
+  "epochs_completed": 10,
+  "total_training_seconds": 9595.43710739998,
+  "batch_size": 64,
+  "workers": 2,
+  "split_file": "D:\\CS663-Plant-Disease-Detection\\data\\splits\\split_80_20_final.csv"
+}

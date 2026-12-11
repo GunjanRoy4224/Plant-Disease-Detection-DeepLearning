@@ -1,0 +1,44 @@
+# Local datasets (raw and preprocessed image archives)
+data/original/
+data/external/
+data/external_plantseg/
+
+# Redundant / large local split & provenance CSVs (consolidated into experiment_split_manifest.csv)
+data/splits/split_*_final.csv
+data/splits/physical_leaf_mapping_final.csv
+data/splits/correction_log.csv
+data/splits/unresolved_manual_review.csv
+
+# Model weights and checkpoints
+checkpoint/
+
+# Report build directory (final PDFs are copied to project root)
+report/
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS and IDE metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

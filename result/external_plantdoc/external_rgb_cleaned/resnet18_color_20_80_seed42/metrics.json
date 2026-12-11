@@ -1,0 +1,13 @@
+{
+  "run_id": "resnet18_color_20_80_seed42",
+  "condition": "external_rgb_cleaned",
+  "num_images": 2571,
+  "num_classes_evaluated": 28,
+  "accuracy_28_masked": 0.19058732010890703,
+  "accuracy_38_unmasked": 0.1645274212368728,
+  "macro_precision_28": 0.3345016760112099,
+  "macro_recall_28": 0.1835643758026436,
+  "macro_f1_28": 0.16685876700858018,
+  "weighted_f1_28": 0.17967889848543667,
+  "inference_seconds": 38.706547599998885
+}
