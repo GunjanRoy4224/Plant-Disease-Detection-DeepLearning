@@ -114,7 +114,7 @@ Original image datasets are excluded from Git tracking and must be obtained from
 
 ## Project Origin & Acknowledgements
 
-This work originated as a course project for *CS663: Fundamentals of Digital Image Processing*, offered by the Department of Computer Science and Engineering, Indian Institute of Technology Bombay, during the author's Master of Technology (M.Tech.) programme in the Department of Environmental Science and Engineering. It was subsequently extended through additional experiments, external zero-shot evaluations, bootstrap uncertainty estimation, and diagnostic error analysis.
+This work originated as a course project for *CS663: Fundamentals of Digital Image Processing*, offered by the Department of Computer Science and Engineering, Indian Institute of Technology Bombay, during the author's Bachelor of Technology (B.Tech.) programme in the Department of Environmental Science and Engineering. It was subsequently extended through additional experiments, external zero-shot evaluations, bootstrap uncertainty estimation, and diagnostic error analysis.
 
 ## Citation
 
